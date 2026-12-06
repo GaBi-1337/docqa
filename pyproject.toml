@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docqa"
+version = "0.2.0"
+description = "Question answering over a folder of documents, with verified quotes as citations"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.26",
+    "rapidocr_onnxruntime>=1.2",
+    "python-docx>=1.1",
+    "lancedb>=0.25",
+    "sentence-transformers>=5.1",
+    "transformers>=5.18",
+    "torch>=2.4",
+    "numpy>=1.26",
+    "openai>=1.50",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[project.scripts]
+docqa = "docqa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docqa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:create_fts_index is deprecated"]
