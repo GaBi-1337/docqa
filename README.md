@@ -340,3 +340,7 @@ The same prompt and excerpts with **Inkling 2 mini**, judged by Inkling at reaso
 - **Thresholds were measured on one manual** with EmbeddingGemma 2 (the gate's 0.67 and the cache's 0.97). The gate is therefore off by default, and with another embedding model the cache reuses exact repeats only.
 - **The generic path is untested end to end with an LLM.** Its chunking heuristics (numbered PDF headings, running-line detection) were checked on synthetic documents only; a PDF without numbered headings falls back to page windows, and a line like "2024 Annual Report" can be mistaken for a numbered heading.
 - **Citation labels use the file name,** so two indexed files with the same name in different folders get the same label.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

@@ -4,6 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "docqa"
+license = "MIT"
+license-files = ["LICENSE"]
 version = "0.2.0"
 description = "Question answering over a folder of documents, with verified quotes as citations"
 readme = "README.md"
